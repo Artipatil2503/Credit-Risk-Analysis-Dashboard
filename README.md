@@ -13,6 +13,16 @@ This project presents an interactive Power BI dashboard designed to analyze cust
 - Data Visualization
 - Exploratory Data Analysis
 
+## Dataset
+
+- **Dataset Name:** PaisaBazaar Credit Score Dataset
+- **Source:** Hugging Face
+- **Dataset Link:** [PaisaBazaar Credit Score Dataset](https://huggingface.co/datasets/Abdullah4747/PaisaBazaar_Credit_Score)
+
+The dataset contains customer financial information, including credit scores, credit utilization, outstanding debt, loan types, delayed payments, credit inquiries and demographic attributes.
+
+This project is developed for educational and portfolio purposes.
+
 ## Project Objectives
 
 - Identify potential high-risk customers.
